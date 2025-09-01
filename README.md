@@ -1,0 +1,2 @@
+# Web-Based-Cholera-Prediction-Model-Using-Machine-Learning
+This is a web-based machine learning model for the spatiotemporal prediction of cholera outbreaks. It utilizes a supervised learning approach and is trained on a dataset of environmental, epidemiological, and demographic features. Data sources include GIS data for water and sanitation infrastructure, and historical cholera case reports.  
